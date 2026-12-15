@@ -1,6 +1,6 @@
 # Sales vs. Finance Revenue & Refund Reconciliation
 
-**Live Interactive Dashboard:** [View Looker Studio Report](https://google.com)
+**Live Interactive Dashboard:** [View Looker Studio Report]([https://google.com](https://datastudio.google.com/reporting/a9cad142-5122-4564-913d-03dc4ae2110f))
 
 ![Sales vs Finance Reconciliation Dashboard](reconciliation-dashboard.png.png)
 
